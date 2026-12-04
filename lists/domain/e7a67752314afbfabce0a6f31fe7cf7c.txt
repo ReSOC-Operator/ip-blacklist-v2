@@ -1,3 +1,2 @@
-example.com
 *.example.net
 www.example.org
